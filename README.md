@@ -28,10 +28,10 @@ Last updated: 2026-12-24
 
 ## 安装链接
 
-- Surge：https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.sgmodule
-- Egern：https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.yaml
-- Loon：https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.lpx
-- Quantumult X：https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.qxrewrite
+- Surge：https://raw.githubusercontent.com/Momentai77/TiebaLite/main/Tieba.Lite.sgmodule
+- Egern：https://raw.githubusercontent.com/Momentai77/TiebaLite/main/Tieba.Lite.yaml
+- Loon：https://raw.githubusercontent.com/Momentai77/TiebaLite/main/Tieba.Lite.lpx
+- Quantumult X：https://raw.githubusercontent.com/Momentai77/TiebaLite/main/Tieba.Lite.qxrewrite
 
 ## 致谢
 
